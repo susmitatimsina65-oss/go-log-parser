@@ -35,3 +35,7 @@ func main() {
 		fmt.Println(line)
 	}
 }
+
+func countOccurrences(path, keyword string) int {
+	return len(filterLines(path, keyword))
+}
